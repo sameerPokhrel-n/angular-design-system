@@ -1,6 +1,6 @@
 import { Component, input } from '@angular/core';
 
-export type ButtonVariant = 'primary' | 'secondary';
+export type ButtonVariant = 'primary' | 'secondary' | 'danger';
 export type ButtonSize = 'medium' | 'large';
 
 /** Styles a native button, so keyboard, focus and form behaviour come for free. */

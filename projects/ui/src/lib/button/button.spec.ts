@@ -34,6 +34,16 @@ describe('SpButton', () => {
     expect(button.dataset['variant']).toBe('secondary');
   });
 
+  it('takes the danger background from its token', async () => {
+    const root = document.documentElement;
+    root.style.setProperty('--sp-color-danger', 'rgb(1, 2, 3)');
+    const { fixture, button } = await setup();
+    fixture.componentInstance.variant.set('danger');
+    await fixture.whenStable();
+    expect(getComputedStyle(button).backgroundColor).toBe('rgb(1, 2, 3)');
+    root.style.removeProperty('--sp-color-danger');
+  });
+
   it('respects the native disabled state', async () => {
     const { fixture, button } = await setup();
     fixture.componentInstance.disabled.set(true);
