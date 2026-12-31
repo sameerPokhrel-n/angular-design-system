@@ -21,6 +21,12 @@
   color: var(--sp-color-action);
 }
 
+:host([data-variant='danger']) {
+  border-color: var(--sp-color-danger);
+  background: var(--sp-color-danger);
+  color: var(--sp-color-on-danger);
+}
+
 :host([data-size='large']) {
   min-height: 3rem;
   padding: 0 var(--sp-space-6);

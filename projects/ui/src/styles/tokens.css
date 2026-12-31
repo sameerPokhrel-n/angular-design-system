@@ -5,6 +5,8 @@
   --sp-grey-950: #101b1f;
   --sp-grey-100: #edf2f3;
   --sp-white: #fff;
+  --sp-red-700: #a4161a;
+  --sp-red-300: #ffa8a3;
 }
 
 /* Layer 2: semantic tokens used by components. */
@@ -13,6 +15,8 @@
   --sp-color-on-action: var(--sp-white);
   --sp-color-surface: var(--sp-white);
   --sp-color-text: var(--sp-grey-950);
+  --sp-color-danger: var(--sp-red-700);
+  --sp-color-on-danger: var(--sp-white);
   --sp-space-2: 0.5rem;
   --sp-space-4: 1rem;
   --sp-space-6: 1.5rem;
@@ -25,4 +29,6 @@
   --sp-color-on-action: var(--sp-grey-950);
   --sp-color-surface: var(--sp-grey-950);
   --sp-color-text: var(--sp-grey-100);
+  --sp-color-danger: var(--sp-red-300);
+  --sp-color-on-danger: var(--sp-grey-950);
 }

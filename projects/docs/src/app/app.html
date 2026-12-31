@@ -5,6 +5,7 @@
   <div class="row">
     <button spButton type="button">Save changes</button>
     <button spButton type="button" variant="secondary">Cancel</button>
+    <button spButton type="button" variant="danger">Delete record</button>
     <button spButton type="button" size="large">Create record</button>
     <button spButton type="button" disabled>Unavailable</button>
   </div>
@@ -13,6 +14,7 @@
     spButton
     type="button"
     variant="secondary"
+    size="medium"
     [attr.aria-pressed]="dark()"
     (click)="toggleTheme()"
   >
