@@ -1,0 +1,21 @@
+<main>
+  <h1>Button</h1>
+  <p>Use one primary button for the main action in a view.</p>
+
+  <div class="row">
+    <button spButton type="button">Save changes</button>
+    <button spButton type="button" variant="secondary">Cancel</button>
+    <button spButton type="button" size="large">Create record</button>
+    <button spButton type="button" disabled>Unavailable</button>
+  </div>
+
+  <button
+    spButton
+    type="button"
+    variant="secondary"
+    [attr.aria-pressed]="dark()"
+    (click)="toggleTheme()"
+  >
+    Dark theme
+  </button>
+</main>

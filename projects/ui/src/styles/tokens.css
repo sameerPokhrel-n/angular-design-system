@@ -1,0 +1,28 @@
+/* Layer 1: primitives. Components must not use these directly. */
+:root {
+  --sp-teal-700: #0b5d66;
+  --sp-teal-300: #7fd1d9;
+  --sp-grey-950: #101b1f;
+  --sp-grey-100: #edf2f3;
+  --sp-white: #fff;
+}
+
+/* Layer 2: semantic tokens used by components. */
+:root {
+  --sp-color-action: var(--sp-teal-700);
+  --sp-color-on-action: var(--sp-white);
+  --sp-color-surface: var(--sp-white);
+  --sp-color-text: var(--sp-grey-950);
+  --sp-space-2: 0.5rem;
+  --sp-space-4: 1rem;
+  --sp-space-6: 1.5rem;
+  --sp-radius-control: 0.375rem;
+  --sp-font: system-ui, sans-serif;
+}
+
+[data-theme='dark'] {
+  --sp-color-action: var(--sp-teal-300);
+  --sp-color-on-action: var(--sp-grey-950);
+  --sp-color-surface: var(--sp-grey-950);
+  --sp-color-text: var(--sp-grey-100);
+}

@@ -1,0 +1,8 @@
+@import '../../ui/src/styles/tokens.css';
+
+body {
+  margin: 0;
+  background: var(--sp-color-surface);
+  color: var(--sp-color-text);
+  font-family: var(--sp-font);
+}
